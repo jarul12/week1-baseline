@@ -1,0 +1,3 @@
+Week 1 project log - 28-12-2026 
+Practised folder and file commands in Command Prompt 
+Safety: use strong passwords and never share OTPs or login tokens 
