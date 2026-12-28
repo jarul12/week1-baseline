@@ -1,11 +1,6 @@
-Week 1 project log - 28-12-2026 
-Practised folder and file commands in Command Prompt 
-Safety: use strong passwords and never share OTPs or login tokens 
-Processor: YOUR_PROCESSOR 
-RAM: YOUR_RAM 
-
-Microsoft Windows [Version 10.0.26300.9974]
-Processor: 13th Gen Intel Core i5-1334U, 1.30 GHz 
-RAM: 16 GB 
-
+Week 1 project log - 28-12-2026
+Practised folder and file commands in Command Prompt
+Safety: use strong passwords and never share OTPs or login tokens
+Processor: 13th Gen Intel Core i5-1334U, 1.30 GHz
+RAM: 16 GB
 Microsoft Windows [Version 10.0.26300.9974]
